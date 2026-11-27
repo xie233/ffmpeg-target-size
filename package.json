@@ -1,0 +1,21 @@
+{
+  "name": "ffmpeg-target-size",
+  "version": "1.0.0",
+  "description": "Budget video/audio bitrates and retry encoding from source to hit an exact MB target with FFmpeg or FFmpeg.wasm.",
+  "type": "module",
+  "main": "./index.ts",
+  "types": "./index.ts",
+  "homepage": "https://videoediting.tips/en/video-compressor",
+  "scripts": {
+    "test": "node --test test.mjs"
+  },
+  "keywords": [
+    "ffmpeg",
+    "ffmpeg-wasm",
+    "video-compression",
+    "bitrate-calculator",
+    "webassembly",
+    "mp4"
+  ],
+  "license": "MIT"
+}
